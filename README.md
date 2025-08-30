@@ -21,7 +21,6 @@ Ao embarcar neste desafio, eu esperava:
 Para manter tudo organizado, este repositório está estruturado da seguinte forma:
 
 *   `README.md`: Este arquivo que você está lendo, contendo a introdução, a descrição do desafio, meus objetivos e um resumo detalhado da minha experiência com cada ferramenta.
-*   `/images`: (Opcional) Uma pasta que pode conter capturas de tela relevantes, caso eu as utilize para ilustrar os passos e resultados obtidos durante a exploração das ferramentas.
 
 ## Minha Experiência Prática e Insights
 
@@ -76,24 +75,6 @@ Para aprofundar o conhecimento e auxiliar na prática, os seguintes recursos for
 
 *   [Explore Speech Studio - Laboratório no Microsoft Learning](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Labs/09-speech.html)
 *   [Analyze text with Language Studio - Laboratório no Microsoft Learning](https://microsoftlearning.github.io/mslearn-ai-fundamentals/Instructions/Labs/06-text-analysis.html)
-
-### Materiais Complementares sobre GitHub
-
-*   [GitHub Quick Start - Repositório com Link para Aulas de Git e GitHub](https://github.com/microsoft/Microsoft-Global-Skills-Initiative/blob/main/GitHub%20Quick%20Start.md)
-*   [GitBook: Formação GitHub Certification - Material textual sobre GitHub](https://gitbook.com/)
-*   [Documentação do GitHub - Guia completo para uso do GitHub](https://docs.github.com/)
-*   [GitHub Markdown - Guia específico para Markdown no GitHub](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-
-## Entrega do Desafio
-
-Para a conclusão deste desafio, as seguintes etapas são necessárias:
-
-1.  **Assistir a todas as vídeo-aulas:** As aulas contêm informações essenciais para o sucesso do projeto.
-2.  **Criar um repositório público no GitHub contendo:**
-    *   Um arquivo `README.md` detalhado (este arquivo).
-    *   Quaisquer arquivos adicionais que sejam relevantes para documentar a experiência.
-    *   Opcionalmente, capturas de tela relevantes organizadas em uma pasta `/images`.
-3.  **Enviar o link do repositório e uma breve descrição** clicando no botão “Entregar Projeto” na plataforma DIO.
 
 
 
